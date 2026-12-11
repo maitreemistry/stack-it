@@ -5,9 +5,9 @@
 *Team Name:* SyntaxError (Team 0737)
 
 *Team Members:*
-- Maitree Mistry (maitreemistry01@gmail.com)
-- Rishi Mehta (mehtarishi625@gmail.com)
-- Parthrajsinh Zala (mitaliradia2947@gmail.com)
-- Mitali Radia (zalaparthrajsinh58@gmail.com)
+- Maitree Mistry 
+- Rishi Mehta 
+- Parthrajsinh Zala 
+- Mitali Radia 
 
 **Video Link:** https://drive.google.com/drive/folders/1kG9oCrMF7zx4TOigVQA0BJjgRXIDp0Qw
